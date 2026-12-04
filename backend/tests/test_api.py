@@ -235,3 +235,13 @@ def test_admin_create_user_and_full_group(admin_client):
     # the new admin can log in
     admin_client.post("/api/auth/logout")
     assert admin_client.post("/api/auth/login", json={"username": "coach", "password": "secreto123"}).json()["user"]["role"] == "admin"
+
+
+def test_frontend_catalog_copy_in_sync():
+    """The serverless GitHub Pages build ships its own copy of the seed catalog."""
+    import json
+    from pathlib import Path
+    root = Path(__file__).resolve().parents[2]
+    back = json.loads((root / "backend/app/data/catalog.json").read_text(encoding="utf-8"))
+    front = json.loads((root / "frontend/src/lib/local/catalog.json").read_text(encoding="utf-8"))
+    assert back == front, "copia backend/app/data/catalog.json en frontend/src/lib/local/catalog.json"

@@ -105,7 +105,7 @@ python -m app.cli promote usuario_existente
 ## Pruebas
 
 ```bash
-# Backend: 19 tests (auth, permisos, aislamiento entre usuarios, generador, trofeos, admin)
+# Backend: 20 tests (auth, permisos, aislamiento entre usuarios, generador, trofeos, admin)
 cd backend && pytest -q
 DATABASE_URL=postgresql+psycopg://user:pass@localhost:5432/fitcasa_test pytest -q   # contra PostgreSQL
 
@@ -201,23 +201,37 @@ uno compartido (por ejemplo Redis).
   Si la API va en otro dominio, define en el build `VITE_API_URL=https://api.tudominio.com` y en el
   backend `CORS_ORIGINS=https://tudominio.com`, `COOKIE_SAMESITE=none` y `COOKIE_SECURE=true`.
 
-## GitHub Pages (solo el frontend)
+## GitHub Pages (versión sin servidor)
 
-GitHub Pages solo sirve archivos estáticos: publica el **frontend**, pero la **API y la base de datos
-tienen que estar en otro servidor** (VPS con Docker, Render, Railway, Fly.io…).
-El workflow `.github/workflows/pages.yml` compila y publica el frontend en cada push a `main`.
+Igual que en *fun-party*, hay una versión **100 % estática** que se publica sola en GitHub Pages. La misma
+interfaz ejecuta la lógica del backend (generador de planes, rachas, trofeos, admin) **dentro del navegador**
+y guarda los datos en **IndexedDB**. No hay que desplegar nada más.
 
-1. Despliega el backend y anota su URL pública con HTTPS (por ejemplo `https://api.tudominio.com`).
-2. En el backend define:
-   `CORS_ORIGINS=https://<usuario>.github.io` (o tu dominio), `COOKIE_SECURE=true` y `COOKIE_SAMESITE=none`.
-3. En GitHub, en *Settings → Secrets and variables → Actions → Variables*, crea `VITE_API_URL` con la URL del backend.
-4. En *Settings → Pages*, pon *Source* = **GitHub Actions**.
+1. Sube el repositorio a GitHub. Para usar Pages con una cuenta gratuita tiene que ser **público**.
+2. En **Settings → Pages → Build and deployment → Source**, elige **GitHub Actions**.
+3. Haz un push a `main`, o pulsa **Run workflow** en *Actions → GitHub Pages*.
+4. Abre `https://<usuario>.github.io/<repositorio>/` y crea tu cuenta: **la primera cuenta creada en cada
+   dispositivo es la de administrador**.
 
-> ⚠️ **Cookies entre dominios:** si el frontend está en `github.io` y la API en otro dominio, la cookie de
-> sesión es «de terceros». Safari (iPhone y Mac) y los modos estrictos de otros navegadores la bloquean, y
-> el inicio de sesión no funcionará. Para evitarlo, usa un **dominio propio para las dos partes**:
-> `app.tudominio.com` en Pages (con la variable `PAGES_CUSTOM_DOMAIN=true`) y `api.tudominio.com` para la API,
-> con `COOKIE_SAMESITE=lax`. La alternativa más sencilla es servir todo desde un mismo servidor con Docker Compose.
+| | Con servidor (Docker) | GitHub Pages (sin servidor) |
+|---|---|---|
+| Datos | PostgreSQL, compartidos entre dispositivos | En este navegador (IndexedDB) |
+| Cuentas | Seguras (bcrypt + cookie HttpOnly) | Solo separan perfiles en este dispositivo (PBKDF2) |
+| Admin | Gestiona a todos los usuarios | Gestiona las cuentas y el catálogo de este navegador |
+| Funcionalidades | Todas | Todas |
+
+Si borras los datos del navegador, pierdes los de la versión sin servidor.
+
+Para compilarla en local:
+`cd frontend && VITE_STORAGE=local VITE_BASE=/fitcasa/ npm run build && cp dist/index.html dist/404.html`.
+Prueba E2E (servida igual que Pages y sin backend): ver `e2e/test_pages_local.py`.
+
+**Pages conectado a tu propio backend (opcional).** Si defines la variable del repositorio `VITE_API_URL`
+(*Settings → Secrets and variables → Actions → Variables*), el workflow compila la versión conectada a ese
+servidor. En el backend tendrás que poner `CORS_ORIGINS=https://<usuario>.github.io`, `COOKIE_SECURE=true`
+y `COOKIE_SAMESITE=none`. Aviso: Safari bloquea las cookies entre dominios distintos. Para esa
+combinación usa un dominio propio para las dos partes (`app.tudominio.com` con `PAGES_CUSTOM_DOMAIN=true`
+y `api.tudominio.com`).
 
 ## Diferencias con la app original
 

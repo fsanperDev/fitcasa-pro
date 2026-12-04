@@ -2,7 +2,7 @@ import { useState } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
 import { Loader2 } from "lucide-react";
 import { useAuth } from "../context/AuthContext";
-import { errorMessage } from "../lib/api";
+import { LOCAL_MODE, errorMessage } from "../lib/api";
 import { Logo } from "../components/ui";
 
 const HERO = "https://images.unsplash.com/photo-1571019613914-85f342c6a11e?crop=entropy&cs=srgb&fm=jpg&q=80&w=1400";
@@ -35,7 +35,7 @@ export default function Login() {
   return (
     <div className="grid min-h-screen lg:grid-cols-2">
       <section className="relative hidden overflow-hidden lg:block">
-        <img src={HERO} alt="" className="absolute inset-0 h-full w-full object-cover opacity-50" />
+        <img src={HERO} alt="" onError={(ev) => (ev.currentTarget.style.visibility = "hidden")} className="absolute inset-0 h-full w-full object-cover opacity-50" />
         <div className="absolute inset-0 bg-gradient-to-t from-bg via-bg/60 to-bg/20" />
         <div className="absolute bottom-0 left-0 p-10">
           <Logo className="mb-6" />
@@ -81,6 +81,12 @@ export default function Login() {
           >
             {isLogin ? <>¿No tienes cuenta? <span className="text-accent">Crear una</span></> : <>¿Ya tienes cuenta? <span className="text-accent">Inicia sesión</span></>}
           </button>
+          {LOCAL_MODE && (
+            <p className="mt-8 rounded-xl border border-line bg-surface p-3 text-xs text-muted">
+              Versión sin servidor: tu cuenta y tus datos se guardan solo en este navegador.
+              La primera cuenta creada en este dispositivo es la de administrador.
+            </p>
+          )}
         </div>
       </section>
     </div>

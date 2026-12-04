@@ -7,6 +7,16 @@ const BASE = (import.meta.env.VITE_API_URL || "").replace(/\/$/, "");
 
 export const api = axios.create({ baseURL: `${BASE}/api`, withCredentials: true });
 
+/** Serverless build for GitHub Pages: the API runs inside the browser (IndexedDB). */
+export const LOCAL_MODE = import.meta.env.VITE_STORAGE === "local";
+
+export async function setupApi() {
+  if (!LOCAL_MODE) return;
+  const { initLocalBackend, localAdapter } = await import("./local/adapter");
+  await initLocalBackend();
+  api.defaults.adapter = localAdapter;
+}
+
 export function errorMessage(err) {
   const detail = err?.response?.data?.detail;
   if (!detail) return err?.response?.status === 429 ? "Demasiados intentos" : "Algo salió mal. Inténtalo de nuevo.";
