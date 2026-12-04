@@ -201,6 +201,24 @@ uno compartido (por ejemplo Redis).
   Si la API va en otro dominio, define en el build `VITE_API_URL=https://api.tudominio.com` y en el
   backend `CORS_ORIGINS=https://tudominio.com`, `COOKIE_SAMESITE=none` y `COOKIE_SECURE=true`.
 
+## GitHub Pages (solo el frontend)
+
+GitHub Pages solo sirve archivos estáticos: publica el **frontend**, pero la **API y la base de datos
+tienen que estar en otro servidor** (VPS con Docker, Render, Railway, Fly.io…).
+El workflow `.github/workflows/pages.yml` compila y publica el frontend en cada push a `main`.
+
+1. Despliega el backend y anota su URL pública con HTTPS (por ejemplo `https://api.tudominio.com`).
+2. En el backend define:
+   `CORS_ORIGINS=https://<usuario>.github.io` (o tu dominio), `COOKIE_SECURE=true` y `COOKIE_SAMESITE=none`.
+3. En GitHub, en *Settings → Secrets and variables → Actions → Variables*, crea `VITE_API_URL` con la URL del backend.
+4. En *Settings → Pages*, pon *Source* = **GitHub Actions**.
+
+> ⚠️ **Cookies entre dominios:** si el frontend está en `github.io` y la API en otro dominio, la cookie de
+> sesión es «de terceros». Safari (iPhone y Mac) y los modos estrictos de otros navegadores la bloquean, y
+> el inicio de sesión no funcionará. Para evitarlo, usa un **dominio propio para las dos partes**:
+> `app.tudominio.com` en Pages (con la variable `PAGES_CUSTOM_DOMAIN=true`) y `api.tudominio.com` para la API,
+> con `COOKIE_SAMESITE=lax`. La alternativa más sencilla es servir todo desde un mismo servidor con Docker Compose.
+
 ## Diferencias con la app original
 
 Están documentadas en la auditoría (§11). Resumen:
