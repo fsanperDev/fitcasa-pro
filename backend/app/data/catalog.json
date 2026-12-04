@@ -1,0 +1,1377 @@
+[
+ {
+  "id": "ex_001",
+  "name": "Flexiones clásicas",
+  "muscle_group": "pecho",
+  "equipment": [
+   "peso_corporal"
+  ],
+  "objectives": [
+   "fuerza",
+   "definicion",
+   "perdida_grasa",
+   "resistencia"
+  ],
+  "difficulty": "principiante",
+  "sets": 4,
+  "reps": "12-15 reps",
+  "work_seconds": 40,
+  "rest_seconds": 60,
+  "calories_per_set": 12,
+  "image": "https://images.unsplash.com/photo-1598971457999-ca4ef48a9a71?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_002",
+  "name": "Flexiones diamante",
+  "muscle_group": "pecho",
+  "equipment": [
+   "peso_corporal"
+  ],
+  "objectives": [
+   "fuerza",
+   "hipertrofia",
+   "definicion"
+  ],
+  "difficulty": "intermedio",
+  "sets": 4,
+  "reps": "10-12 reps",
+  "work_seconds": 40,
+  "rest_seconds": 60,
+  "calories_per_set": 13,
+  "image": "https://images.unsplash.com/photo-1598971639058-fab3c3109a00?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_003",
+  "name": "Flexiones inclinadas",
+  "muscle_group": "pecho",
+  "equipment": [
+   "peso_corporal"
+  ],
+  "objectives": [
+   "resistencia",
+   "definicion",
+   "perdida_grasa"
+  ],
+  "difficulty": "principiante",
+  "sets": 3,
+  "reps": "15 reps",
+  "work_seconds": 40,
+  "rest_seconds": 45,
+  "calories_per_set": 10,
+  "image": "https://images.unsplash.com/photo-1571019613914-85f342c6a11e?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_004",
+  "name": "Flexiones declinadas",
+  "muscle_group": "pecho",
+  "equipment": [
+   "peso_corporal",
+   "banco"
+  ],
+  "objectives": [
+   "fuerza",
+   "hipertrofia"
+  ],
+  "difficulty": "intermedio",
+  "sets": 4,
+  "reps": "10-12 reps",
+  "work_seconds": 45,
+  "rest_seconds": 60,
+  "calories_per_set": 14,
+  "image": "https://images.unsplash.com/photo-1598971457999-ca4ef48a9a71?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_005",
+  "name": "Press banca con mancuernas",
+  "muscle_group": "pecho",
+  "equipment": [
+   "mancuernas",
+   "banco"
+  ],
+  "objectives": [
+   "fuerza",
+   "hipertrofia"
+  ],
+  "difficulty": "intermedio",
+  "sets": 4,
+  "reps": "10-12 reps",
+  "work_seconds": 45,
+  "rest_seconds": 75,
+  "calories_per_set": 15,
+  "image": "https://images.unsplash.com/photo-1598971639058-fab3c3109a00?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_006",
+  "name": "Aperturas con mancuernas",
+  "muscle_group": "pecho",
+  "equipment": [
+   "mancuernas",
+   "banco"
+  ],
+  "objectives": [
+   "definicion",
+   "hipertrofia"
+  ],
+  "difficulty": "intermedio",
+  "sets": 3,
+  "reps": "12 reps",
+  "work_seconds": 40,
+  "rest_seconds": 60,
+  "calories_per_set": 11,
+  "image": "https://images.unsplash.com/photo-1571019613914-85f342c6a11e?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_007",
+  "name": "Press de pecho con barra",
+  "muscle_group": "pecho",
+  "equipment": [
+   "barra",
+   "banco"
+  ],
+  "objectives": [
+   "fuerza",
+   "hipertrofia"
+  ],
+  "difficulty": "avanzado",
+  "sets": 4,
+  "reps": "8-10 reps",
+  "work_seconds": 50,
+  "rest_seconds": 90,
+  "calories_per_set": 18,
+  "image": "https://images.unsplash.com/photo-1598971457999-ca4ef48a9a71?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_008",
+  "name": "Press de pecho con banda elástica",
+  "muscle_group": "pecho",
+  "equipment": [
+   "bandas_elasticas"
+  ],
+  "objectives": [
+   "resistencia",
+   "definicion"
+  ],
+  "difficulty": "principiante",
+  "sets": 3,
+  "reps": "15 reps",
+  "work_seconds": 40,
+  "rest_seconds": 45,
+  "calories_per_set": 9,
+  "image": "https://images.unsplash.com/photo-1598971639058-fab3c3109a00?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_009",
+  "name": "Pullover con mancuerna",
+  "muscle_group": "pecho",
+  "equipment": [
+   "mancuernas",
+   "banco"
+  ],
+  "objectives": [
+   "hipertrofia",
+   "movilidad"
+  ],
+  "difficulty": "intermedio",
+  "sets": 3,
+  "reps": "12 reps",
+  "work_seconds": 45,
+  "rest_seconds": 60,
+  "calories_per_set": 12,
+  "image": "https://images.unsplash.com/photo-1571019613914-85f342c6a11e?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_010",
+  "name": "Flexiones sobre pelota de pilates",
+  "muscle_group": "pecho",
+  "equipment": [
+   "peso_corporal",
+   "pelota_pilates"
+  ],
+  "objectives": [
+   "resistencia",
+   "definicion"
+  ],
+  "difficulty": "intermedio",
+  "sets": 3,
+  "reps": "12 reps",
+  "work_seconds": 40,
+  "rest_seconds": 60,
+  "calories_per_set": 11,
+  "image": "https://images.unsplash.com/photo-1598971457999-ca4ef48a9a71?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_011",
+  "name": "Remo con mancuerna a una mano",
+  "muscle_group": "espalda",
+  "equipment": [
+   "mancuernas",
+   "banco"
+  ],
+  "objectives": [
+   "fuerza",
+   "hipertrofia"
+  ],
+  "difficulty": "principiante",
+  "sets": 4,
+  "reps": "12 reps",
+  "work_seconds": 45,
+  "rest_seconds": 60,
+  "calories_per_set": 13,
+  "image": "https://images.unsplash.com/photo-1532384661798-58b53a4fbe37?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_012",
+  "name": "Remo con barra",
+  "muscle_group": "espalda",
+  "equipment": [
+   "barra"
+  ],
+  "objectives": [
+   "fuerza",
+   "hipertrofia"
+  ],
+  "difficulty": "intermedio",
+  "sets": 4,
+  "reps": "10 reps",
+  "work_seconds": 45,
+  "rest_seconds": 75,
+  "calories_per_set": 16,
+  "image": "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_013",
+  "name": "Peso muerto con mancuernas",
+  "muscle_group": "espalda",
+  "equipment": [
+   "mancuernas"
+  ],
+  "objectives": [
+   "fuerza",
+   "hipertrofia"
+  ],
+  "difficulty": "intermedio",
+  "sets": 4,
+  "reps": "10-12 reps",
+  "work_seconds": 45,
+  "rest_seconds": 75,
+  "calories_per_set": 17,
+  "image": "https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_014",
+  "name": "Peso muerto con barra",
+  "muscle_group": "espalda",
+  "equipment": [
+   "barra"
+  ],
+  "objectives": [
+   "fuerza"
+  ],
+  "difficulty": "avanzado",
+  "sets": 4,
+  "reps": "6-8 reps",
+  "work_seconds": 50,
+  "rest_seconds": 90,
+  "calories_per_set": 20,
+  "image": "https://images.unsplash.com/photo-1532384661798-58b53a4fbe37?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_015",
+  "name": "Superman",
+  "muscle_group": "espalda",
+  "equipment": [
+   "peso_corporal"
+  ],
+  "objectives": [
+   "resistencia",
+   "movilidad"
+  ],
+  "difficulty": "principiante",
+  "sets": 3,
+  "reps": "15 reps",
+  "work_seconds": 35,
+  "rest_seconds": 45,
+  "calories_per_set": 7,
+  "image": "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_016",
+  "name": "Remo con banda elástica",
+  "muscle_group": "espalda",
+  "equipment": [
+   "bandas_elasticas"
+  ],
+  "objectives": [
+   "resistencia",
+   "definicion"
+  ],
+  "difficulty": "principiante",
+  "sets": 3,
+  "reps": "15 reps",
+  "work_seconds": 40,
+  "rest_seconds": 45,
+  "calories_per_set": 9,
+  "image": "https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_017",
+  "name": "Dominadas",
+  "muscle_group": "espalda",
+  "equipment": [
+   "peso_corporal"
+  ],
+  "objectives": [
+   "fuerza",
+   "hipertrofia"
+  ],
+  "difficulty": "avanzado",
+  "sets": 4,
+  "reps": "6-10 reps",
+  "work_seconds": 40,
+  "rest_seconds": 90,
+  "calories_per_set": 15,
+  "image": "https://images.unsplash.com/photo-1532384661798-58b53a4fbe37?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_018",
+  "name": "Remo invertido",
+  "muscle_group": "espalda",
+  "equipment": [
+   "peso_corporal",
+   "barra"
+  ],
+  "objectives": [
+   "fuerza",
+   "resistencia"
+  ],
+  "difficulty": "intermedio",
+  "sets": 3,
+  "reps": "12 reps",
+  "work_seconds": 40,
+  "rest_seconds": 60,
+  "calories_per_set": 11,
+  "image": "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_019",
+  "name": "Remo con kettlebell",
+  "muscle_group": "espalda",
+  "equipment": [
+   "kettlebell"
+  ],
+  "objectives": [
+   "fuerza",
+   "hipertrofia"
+  ],
+  "difficulty": "intermedio",
+  "sets": 4,
+  "reps": "12 reps",
+  "work_seconds": 45,
+  "rest_seconds": 60,
+  "calories_per_set": 14,
+  "image": "https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_020",
+  "name": "Remo horizontal con TRX",
+  "muscle_group": "espalda",
+  "equipment": [
+   "trx"
+  ],
+  "objectives": [
+   "fuerza",
+   "resistencia",
+   "definicion"
+  ],
+  "difficulty": "intermedio",
+  "sets": 3,
+  "reps": "12-15 reps",
+  "work_seconds": 40,
+  "rest_seconds": 60,
+  "calories_per_set": 12,
+  "image": "https://images.unsplash.com/photo-1532384661798-58b53a4fbe37?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_021",
+  "name": "Sentadillas",
+  "muscle_group": "piernas",
+  "equipment": [
+   "peso_corporal"
+  ],
+  "objectives": [
+   "fuerza",
+   "resistencia",
+   "perdida_grasa"
+  ],
+  "difficulty": "principiante",
+  "sets": 4,
+  "reps": "15-20 reps",
+  "work_seconds": 45,
+  "rest_seconds": 60,
+  "calories_per_set": 16,
+  "image": "https://images.unsplash.com/photo-1574680178050-55c6a6a96e0a?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_022",
+  "name": "Sentadilla goblet",
+  "muscle_group": "piernas",
+  "equipment": [
+   "mancuernas",
+   "kettlebell"
+  ],
+  "objectives": [
+   "fuerza",
+   "hipertrofia"
+  ],
+  "difficulty": "intermedio",
+  "sets": 4,
+  "reps": "12 reps",
+  "work_seconds": 45,
+  "rest_seconds": 75,
+  "calories_per_set": 18,
+  "image": "https://images.unsplash.com/photo-1546483875-ad9014c88eba?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_023",
+  "name": "Zancadas",
+  "muscle_group": "piernas",
+  "equipment": [
+   "peso_corporal"
+  ],
+  "objectives": [
+   "resistencia",
+   "definicion",
+   "perdida_grasa"
+  ],
+  "difficulty": "principiante",
+  "sets": 3,
+  "reps": "12 por pierna",
+  "work_seconds": 45,
+  "rest_seconds": 60,
+  "calories_per_set": 14,
+  "image": "https://images.unsplash.com/photo-1649887974297-4be052375a67?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_024",
+  "name": "Zancadas con mancuernas",
+  "muscle_group": "piernas",
+  "equipment": [
+   "mancuernas"
+  ],
+  "objectives": [
+   "fuerza",
+   "hipertrofia"
+  ],
+  "difficulty": "intermedio",
+  "sets": 4,
+  "reps": "10 por pierna",
+  "work_seconds": 50,
+  "rest_seconds": 75,
+  "calories_per_set": 17,
+  "image": "https://images.unsplash.com/photo-1574680178050-55c6a6a96e0a?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_025",
+  "name": "Peso muerto rumano con mancuernas",
+  "muscle_group": "piernas",
+  "equipment": [
+   "mancuernas"
+  ],
+  "objectives": [
+   "fuerza",
+   "hipertrofia"
+  ],
+  "difficulty": "intermedio",
+  "sets": 4,
+  "reps": "10-12 reps",
+  "work_seconds": 45,
+  "rest_seconds": 75,
+  "calories_per_set": 16,
+  "image": "https://images.unsplash.com/photo-1546483875-ad9014c88eba?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_026",
+  "name": "Sentadilla búlgara",
+  "muscle_group": "piernas",
+  "equipment": [
+   "mancuernas",
+   "banco"
+  ],
+  "objectives": [
+   "fuerza",
+   "hipertrofia",
+   "definicion"
+  ],
+  "difficulty": "avanzado",
+  "sets": 3,
+  "reps": "10 por pierna",
+  "work_seconds": 50,
+  "rest_seconds": 75,
+  "calories_per_set": 18,
+  "image": "https://images.unsplash.com/photo-1649887974297-4be052375a67?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_027",
+  "name": "Puente de glúteos",
+  "muscle_group": "piernas",
+  "equipment": [
+   "peso_corporal"
+  ],
+  "objectives": [
+   "resistencia",
+   "definicion",
+   "movilidad"
+  ],
+  "difficulty": "principiante",
+  "sets": 4,
+  "reps": "15 reps",
+  "work_seconds": 40,
+  "rest_seconds": 45,
+  "calories_per_set": 10,
+  "image": "https://images.unsplash.com/photo-1574680178050-55c6a6a96e0a?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_028",
+  "name": "Elevación de gemelos",
+  "muscle_group": "piernas",
+  "equipment": [
+   "peso_corporal"
+  ],
+  "objectives": [
+   "resistencia",
+   "definicion"
+  ],
+  "difficulty": "principiante",
+  "sets": 4,
+  "reps": "20 reps",
+  "work_seconds": 30,
+  "rest_seconds": 40,
+  "calories_per_set": 8,
+  "image": "https://images.unsplash.com/photo-1546483875-ad9014c88eba?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_029",
+  "name": "Sentadilla con barra",
+  "muscle_group": "piernas",
+  "equipment": [
+   "barra"
+  ],
+  "objectives": [
+   "fuerza",
+   "hipertrofia"
+  ],
+  "difficulty": "avanzado",
+  "sets": 4,
+  "reps": "8-10 reps",
+  "work_seconds": 50,
+  "rest_seconds": 90,
+  "calories_per_set": 22,
+  "image": "https://images.unsplash.com/photo-1649887974297-4be052375a67?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_030",
+  "name": "Sentadilla isométrica en pared",
+  "muscle_group": "piernas",
+  "equipment": [
+   "peso_corporal"
+  ],
+  "objectives": [
+   "resistencia"
+  ],
+  "difficulty": "principiante",
+  "sets": 3,
+  "reps": "45 seg",
+  "work_seconds": 45,
+  "rest_seconds": 45,
+  "calories_per_set": 9,
+  "image": "https://images.unsplash.com/photo-1574680178050-55c6a6a96e0a?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_031",
+  "name": "Hip thrust con barra",
+  "muscle_group": "piernas",
+  "equipment": [
+   "barra",
+   "banco"
+  ],
+  "objectives": [
+   "fuerza",
+   "hipertrofia"
+  ],
+  "difficulty": "intermedio",
+  "sets": 4,
+  "reps": "12 reps",
+  "work_seconds": 45,
+  "rest_seconds": 75,
+  "calories_per_set": 18,
+  "image": "https://images.unsplash.com/photo-1546483875-ad9014c88eba?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_032",
+  "name": "Press militar con mancuernas",
+  "muscle_group": "hombros",
+  "equipment": [
+   "mancuernas"
+  ],
+  "objectives": [
+   "fuerza",
+   "hipertrofia"
+  ],
+  "difficulty": "intermedio",
+  "sets": 4,
+  "reps": "10-12 reps",
+  "work_seconds": 45,
+  "rest_seconds": 75,
+  "calories_per_set": 14,
+  "image": "https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_033",
+  "name": "Elevaciones laterales",
+  "muscle_group": "hombros",
+  "equipment": [
+   "mancuernas"
+  ],
+  "objectives": [
+   "definicion",
+   "hipertrofia"
+  ],
+  "difficulty": "principiante",
+  "sets": 3,
+  "reps": "15 reps",
+  "work_seconds": 40,
+  "rest_seconds": 60,
+  "calories_per_set": 9,
+  "image": "https://images.unsplash.com/photo-1616803689943-5601631c7fec?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_034",
+  "name": "Elevaciones frontales",
+  "muscle_group": "hombros",
+  "equipment": [
+   "mancuernas"
+  ],
+  "objectives": [
+   "definicion",
+   "hipertrofia"
+  ],
+  "difficulty": "principiante",
+  "sets": 3,
+  "reps": "12 reps",
+  "work_seconds": 40,
+  "rest_seconds": 60,
+  "calories_per_set": 9,
+  "image": "https://images.unsplash.com/photo-1733077151330-a6f3a257926b?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_035",
+  "name": "Pájaros (deltoides posterior)",
+  "muscle_group": "hombros",
+  "equipment": [
+   "mancuernas"
+  ],
+  "objectives": [
+   "definicion",
+   "hipertrofia"
+  ],
+  "difficulty": "intermedio",
+  "sets": 3,
+  "reps": "15 reps",
+  "work_seconds": 40,
+  "rest_seconds": 60,
+  "calories_per_set": 9,
+  "image": "https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_036",
+  "name": "Press militar con barra",
+  "muscle_group": "hombros",
+  "equipment": [
+   "barra"
+  ],
+  "objectives": [
+   "fuerza",
+   "hipertrofia"
+  ],
+  "difficulty": "avanzado",
+  "sets": 4,
+  "reps": "8-10 reps",
+  "work_seconds": 50,
+  "rest_seconds": 90,
+  "calories_per_set": 17,
+  "image": "https://images.unsplash.com/photo-1616803689943-5601631c7fec?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_037",
+  "name": "Press Arnold",
+  "muscle_group": "hombros",
+  "equipment": [
+   "mancuernas"
+  ],
+  "objectives": [
+   "hipertrofia",
+   "fuerza"
+  ],
+  "difficulty": "intermedio",
+  "sets": 4,
+  "reps": "10 reps",
+  "work_seconds": 45,
+  "rest_seconds": 75,
+  "calories_per_set": 15,
+  "image": "https://images.unsplash.com/photo-1733077151330-a6f3a257926b?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_038",
+  "name": "Elevaciones laterales con banda",
+  "muscle_group": "hombros",
+  "equipment": [
+   "bandas_elasticas"
+  ],
+  "objectives": [
+   "resistencia",
+   "definicion"
+  ],
+  "difficulty": "principiante",
+  "sets": 3,
+  "reps": "15 reps",
+  "work_seconds": 35,
+  "rest_seconds": 45,
+  "calories_per_set": 8,
+  "image": "https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_039",
+  "name": "Pike push up",
+  "muscle_group": "hombros",
+  "equipment": [
+   "peso_corporal"
+  ],
+  "objectives": [
+   "fuerza",
+   "resistencia"
+  ],
+  "difficulty": "intermedio",
+  "sets": 3,
+  "reps": "10-12 reps",
+  "work_seconds": 40,
+  "rest_seconds": 60,
+  "calories_per_set": 12,
+  "image": "https://images.unsplash.com/photo-1616803689943-5601631c7fec?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_040",
+  "name": "Press de hombros con kettlebell",
+  "muscle_group": "hombros",
+  "equipment": [
+   "kettlebell"
+  ],
+  "objectives": [
+   "fuerza",
+   "hipertrofia"
+  ],
+  "difficulty": "intermedio",
+  "sets": 4,
+  "reps": "10 reps",
+  "work_seconds": 45,
+  "rest_seconds": 75,
+  "calories_per_set": 14,
+  "image": "https://images.unsplash.com/photo-1733077151330-a6f3a257926b?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_041",
+  "name": "Curl de bíceps con mancuernas",
+  "muscle_group": "brazos",
+  "equipment": [
+   "mancuernas"
+  ],
+  "objectives": [
+   "hipertrofia",
+   "definicion"
+  ],
+  "difficulty": "principiante",
+  "sets": 4,
+  "reps": "12 reps",
+  "work_seconds": 40,
+  "rest_seconds": 60,
+  "calories_per_set": 9,
+  "image": "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_042",
+  "name": "Curl martillo",
+  "muscle_group": "brazos",
+  "equipment": [
+   "mancuernas"
+  ],
+  "objectives": [
+   "hipertrofia",
+   "fuerza"
+  ],
+  "difficulty": "principiante",
+  "sets": 3,
+  "reps": "12 reps",
+  "work_seconds": 40,
+  "rest_seconds": 60,
+  "calories_per_set": 9,
+  "image": "https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_043",
+  "name": "Curl con barra",
+  "muscle_group": "brazos",
+  "equipment": [
+   "barra"
+  ],
+  "objectives": [
+   "fuerza",
+   "hipertrofia"
+  ],
+  "difficulty": "intermedio",
+  "sets": 4,
+  "reps": "10 reps",
+  "work_seconds": 40,
+  "rest_seconds": 75,
+  "calories_per_set": 11,
+  "image": "https://images.unsplash.com/photo-1641337221253-fdc7237f6b61?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_044",
+  "name": "Fondos de tríceps en banco",
+  "muscle_group": "brazos",
+  "equipment": [
+   "peso_corporal",
+   "banco"
+  ],
+  "objectives": [
+   "fuerza",
+   "definicion",
+   "resistencia"
+  ],
+  "difficulty": "principiante",
+  "sets": 4,
+  "reps": "12-15 reps",
+  "work_seconds": 40,
+  "rest_seconds": 60,
+  "calories_per_set": 11,
+  "image": "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_045",
+  "name": "Extensión de tríceps con mancuerna",
+  "muscle_group": "brazos",
+  "equipment": [
+   "mancuernas"
+  ],
+  "objectives": [
+   "hipertrofia",
+   "definicion"
+  ],
+  "difficulty": "principiante",
+  "sets": 3,
+  "reps": "12 reps",
+  "work_seconds": 40,
+  "rest_seconds": 60,
+  "calories_per_set": 9,
+  "image": "https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_046",
+  "name": "Curl con banda elástica",
+  "muscle_group": "brazos",
+  "equipment": [
+   "bandas_elasticas"
+  ],
+  "objectives": [
+   "resistencia",
+   "definicion"
+  ],
+  "difficulty": "principiante",
+  "sets": 3,
+  "reps": "15 reps",
+  "work_seconds": 35,
+  "rest_seconds": 45,
+  "calories_per_set": 7,
+  "image": "https://images.unsplash.com/photo-1641337221253-fdc7237f6b61?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_047",
+  "name": "Patada de tríceps",
+  "muscle_group": "brazos",
+  "equipment": [
+   "mancuernas"
+  ],
+  "objectives": [
+   "definicion",
+   "hipertrofia"
+  ],
+  "difficulty": "principiante",
+  "sets": 3,
+  "reps": "15 reps",
+  "work_seconds": 35,
+  "rest_seconds": 45,
+  "calories_per_set": 8,
+  "image": "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_048",
+  "name": "Press francés",
+  "muscle_group": "brazos",
+  "equipment": [
+   "mancuernas",
+   "banco"
+  ],
+  "objectives": [
+   "hipertrofia",
+   "fuerza"
+  ],
+  "difficulty": "intermedio",
+  "sets": 3,
+  "reps": "12 reps",
+  "work_seconds": 40,
+  "rest_seconds": 60,
+  "calories_per_set": 10,
+  "image": "https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_049",
+  "name": "Curl concentrado",
+  "muscle_group": "brazos",
+  "equipment": [
+   "mancuernas",
+   "banco"
+  ],
+  "objectives": [
+   "hipertrofia"
+  ],
+  "difficulty": "intermedio",
+  "sets": 3,
+  "reps": "12 reps",
+  "work_seconds": 40,
+  "rest_seconds": 60,
+  "calories_per_set": 9,
+  "image": "https://images.unsplash.com/photo-1641337221253-fdc7237f6b61?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_050",
+  "name": "Plancha abdominal",
+  "muscle_group": "core",
+  "equipment": [
+   "peso_corporal"
+  ],
+  "objectives": [
+   "resistencia",
+   "definicion"
+  ],
+  "difficulty": "principiante",
+  "sets": 3,
+  "reps": "40-60 seg",
+  "work_seconds": 50,
+  "rest_seconds": 45,
+  "calories_per_set": 8,
+  "image": "https://images.unsplash.com/photo-1571019613576-2b22c76fd955?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_051",
+  "name": "Plancha lateral",
+  "muscle_group": "core",
+  "equipment": [
+   "peso_corporal"
+  ],
+  "objectives": [
+   "resistencia",
+   "definicion"
+  ],
+  "difficulty": "intermedio",
+  "sets": 3,
+  "reps": "30 seg por lado",
+  "work_seconds": 60,
+  "rest_seconds": 45,
+  "calories_per_set": 8,
+  "image": "https://images.unsplash.com/photo-1653773869760-5b0f846231fb?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_052",
+  "name": "Crunch abdominal",
+  "muscle_group": "core",
+  "equipment": [
+   "peso_corporal"
+  ],
+  "objectives": [
+   "definicion",
+   "resistencia"
+  ],
+  "difficulty": "principiante",
+  "sets": 4,
+  "reps": "20 reps",
+  "work_seconds": 35,
+  "rest_seconds": 45,
+  "calories_per_set": 7,
+  "image": "https://images.unsplash.com/photo-1714646442330-9068099f5521?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_053",
+  "name": "Elevación de piernas",
+  "muscle_group": "core",
+  "equipment": [
+   "peso_corporal"
+  ],
+  "objectives": [
+   "definicion",
+   "fuerza"
+  ],
+  "difficulty": "intermedio",
+  "sets": 3,
+  "reps": "15 reps",
+  "work_seconds": 40,
+  "rest_seconds": 45,
+  "calories_per_set": 9,
+  "image": "https://images.unsplash.com/photo-1571019613576-2b22c76fd955?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_054",
+  "name": "Russian twist",
+  "muscle_group": "core",
+  "equipment": [
+   "peso_corporal",
+   "mancuernas"
+  ],
+  "objectives": [
+   "definicion",
+   "perdida_grasa"
+  ],
+  "difficulty": "intermedio",
+  "sets": 3,
+  "reps": "20 reps",
+  "work_seconds": 40,
+  "rest_seconds": 45,
+  "calories_per_set": 10,
+  "image": "https://images.unsplash.com/photo-1653773869760-5b0f846231fb?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_055",
+  "name": "Mountain climbers",
+  "muscle_group": "core",
+  "equipment": [
+   "peso_corporal"
+  ],
+  "objectives": [
+   "perdida_grasa",
+   "resistencia"
+  ],
+  "difficulty": "principiante",
+  "sets": 4,
+  "reps": "40 seg",
+  "work_seconds": 40,
+  "rest_seconds": 30,
+  "calories_per_set": 13,
+  "image": "https://images.unsplash.com/photo-1714646442330-9068099f5521?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_056",
+  "name": "Bicycle crunch",
+  "muscle_group": "core",
+  "equipment": [
+   "peso_corporal"
+  ],
+  "objectives": [
+   "definicion",
+   "perdida_grasa"
+  ],
+  "difficulty": "principiante",
+  "sets": 3,
+  "reps": "20 reps",
+  "work_seconds": 40,
+  "rest_seconds": 40,
+  "calories_per_set": 9,
+  "image": "https://images.unsplash.com/photo-1571019613576-2b22c76fd955?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_057",
+  "name": "Plancha sobre pelota de pilates",
+  "muscle_group": "core",
+  "equipment": [
+   "pelota_pilates"
+  ],
+  "objectives": [
+   "resistencia",
+   "definicion"
+  ],
+  "difficulty": "intermedio",
+  "sets": 3,
+  "reps": "40 seg",
+  "work_seconds": 50,
+  "rest_seconds": 45,
+  "calories_per_set": 9,
+  "image": "https://images.unsplash.com/photo-1653773869760-5b0f846231fb?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_058",
+  "name": "Ab rollout con pelota",
+  "muscle_group": "core",
+  "equipment": [
+   "pelota_pilates"
+  ],
+  "objectives": [
+   "fuerza",
+   "definicion"
+  ],
+  "difficulty": "avanzado",
+  "sets": 3,
+  "reps": "10-12 reps",
+  "work_seconds": 45,
+  "rest_seconds": 60,
+  "calories_per_set": 11,
+  "image": "https://images.unsplash.com/photo-1714646442330-9068099f5521?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_059",
+  "name": "Dead bug",
+  "muscle_group": "core",
+  "equipment": [
+   "peso_corporal"
+  ],
+  "objectives": [
+   "movilidad",
+   "definicion"
+  ],
+  "difficulty": "principiante",
+  "sets": 3,
+  "reps": "12 por lado",
+  "work_seconds": 40,
+  "rest_seconds": 40,
+  "calories_per_set": 7,
+  "image": "https://images.unsplash.com/photo-1571019613576-2b22c76fd955?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_060",
+  "name": "Burpees",
+  "muscle_group": "piernas",
+  "equipment": [
+   "peso_corporal"
+  ],
+  "objectives": [
+   "perdida_grasa",
+   "resistencia"
+  ],
+  "difficulty": "intermedio",
+  "sets": 4,
+  "reps": "12 reps",
+  "work_seconds": 45,
+  "rest_seconds": 45,
+  "calories_per_set": 18,
+  "image": "https://images.unsplash.com/photo-1649887974297-4be052375a67?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_061",
+  "name": "Thrusters con mancuernas",
+  "muscle_group": "hombros",
+  "equipment": [
+   "mancuernas"
+  ],
+  "objectives": [
+   "fuerza",
+   "perdida_grasa",
+   "resistencia"
+  ],
+  "difficulty": "intermedio",
+  "sets": 4,
+  "reps": "12 reps",
+  "work_seconds": 50,
+  "rest_seconds": 60,
+  "calories_per_set": 20,
+  "image": "https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_062",
+  "name": "Swing con kettlebell",
+  "muscle_group": "piernas",
+  "equipment": [
+   "kettlebell"
+  ],
+  "objectives": [
+   "perdida_grasa",
+   "fuerza",
+   "resistencia"
+  ],
+  "difficulty": "intermedio",
+  "sets": 4,
+  "reps": "15 reps",
+  "work_seconds": 45,
+  "rest_seconds": 45,
+  "calories_per_set": 19,
+  "image": "https://images.unsplash.com/photo-1574680178050-55c6a6a96e0a?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_063",
+  "name": "Saltos de tijera (jumping jacks)",
+  "muscle_group": "piernas",
+  "equipment": [
+   "peso_corporal"
+  ],
+  "objectives": [
+   "perdida_grasa",
+   "resistencia"
+  ],
+  "difficulty": "principiante",
+  "sets": 4,
+  "reps": "45 seg",
+  "work_seconds": 45,
+  "rest_seconds": 30,
+  "calories_per_set": 14,
+  "image": "https://images.unsplash.com/photo-1546483875-ad9014c88eba?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_064",
+  "name": "Clean and press con mancuernas",
+  "muscle_group": "hombros",
+  "equipment": [
+   "mancuernas"
+  ],
+  "objectives": [
+   "fuerza",
+   "perdida_grasa"
+  ],
+  "difficulty": "avanzado",
+  "sets": 4,
+  "reps": "10 reps",
+  "work_seconds": 50,
+  "rest_seconds": 60,
+  "calories_per_set": 21,
+  "image": "https://images.unsplash.com/photo-1616803689943-5601631c7fec?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_065",
+  "name": "Escaladores con TRX",
+  "muscle_group": "core",
+  "equipment": [
+   "trx"
+  ],
+  "objectives": [
+   "resistencia",
+   "perdida_grasa"
+  ],
+  "difficulty": "intermedio",
+  "sets": 3,
+  "reps": "40 seg",
+  "work_seconds": 40,
+  "rest_seconds": 45,
+  "calories_per_set": 15,
+  "image": "https://images.unsplash.com/photo-1653773869760-5b0f846231fb?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_066",
+  "name": "Renegade row (remo + flexión)",
+  "muscle_group": "espalda",
+  "equipment": [
+   "mancuernas"
+  ],
+  "objectives": [
+   "fuerza",
+   "perdida_grasa"
+  ],
+  "difficulty": "avanzado",
+  "sets": 4,
+  "reps": "10 reps",
+  "work_seconds": 50,
+  "rest_seconds": 60,
+  "calories_per_set": 19,
+  "image": "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_067",
+  "name": "Sentadilla con salto",
+  "muscle_group": "piernas",
+  "equipment": [
+   "peso_corporal"
+  ],
+  "objectives": [
+   "perdida_grasa",
+   "resistencia"
+  ],
+  "difficulty": "intermedio",
+  "sets": 4,
+  "reps": "15 reps",
+  "work_seconds": 45,
+  "rest_seconds": 45,
+  "calories_per_set": 17,
+  "image": "https://images.unsplash.com/photo-1649887974297-4be052375a67?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_068",
+  "name": "Sprint en el sitio",
+  "muscle_group": "piernas",
+  "equipment": [
+   "peso_corporal"
+  ],
+  "objectives": [
+   "perdida_grasa",
+   "resistencia"
+  ],
+  "difficulty": "principiante",
+  "sets": 4,
+  "reps": "40 seg",
+  "work_seconds": 40,
+  "rest_seconds": 30,
+  "calories_per_set": 15,
+  "image": "https://images.unsplash.com/photo-1574680178050-55c6a6a96e0a?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_069",
+  "name": "Turkish get-up con kettlebell",
+  "muscle_group": "core",
+  "equipment": [
+   "kettlebell"
+  ],
+  "objectives": [
+   "fuerza",
+   "movilidad"
+  ],
+  "difficulty": "avanzado",
+  "sets": 3,
+  "reps": "5 por lado",
+  "work_seconds": 60,
+  "rest_seconds": 60,
+  "calories_per_set": 16,
+  "image": "https://images.unsplash.com/photo-1714646442330-9068099f5521?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_070",
+  "name": "Press banca declinado con mancuernas",
+  "muscle_group": "pecho",
+  "equipment": [
+   "mancuernas",
+   "banco"
+  ],
+  "objectives": [
+   "fuerza",
+   "hipertrofia"
+  ],
+  "difficulty": "intermedio",
+  "sets": 4,
+  "reps": "10-12 reps",
+  "work_seconds": 45,
+  "rest_seconds": 75,
+  "calories_per_set": 15,
+  "image": "https://images.unsplash.com/photo-1598971639058-fab3c3109a00?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ },
+ {
+  "id": "ex_071",
+  "name": "Press banca inclinado con mancuernas",
+  "muscle_group": "pecho",
+  "equipment": [
+   "mancuernas",
+   "banco"
+  ],
+  "objectives": [
+   "fuerza",
+   "hipertrofia"
+  ],
+  "difficulty": "intermedio",
+  "sets": 4,
+  "reps": "12 reps",
+  "work_seconds": 45,
+  "rest_seconds": 75,
+  "calories_per_set": 15,
+  "image": "https://images.unsplash.com/photo-1571019613914-85f342c6a11e?crop=entropy&cs=srgb&fm=jpg&q=80&w=800"
+ }
+]

@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Theme tokens (RGB triplets so Tailwind can apply opacity). Dark is the default, as in the original. */
+:root {
+  --bg: 10 10 15;
+  --surface: 19 19 27;
+  --surface-2: 27 27 37;
+  --line: 40 40 52;
+  --ink: 242 242 245;
+  --muted: 138 138 153;
+  --accent: 212 255 31;
+  --accent-ink: 10 10 15;
+  --kcal: 245 165 36;
+  color-scheme: dark;
+}
+.light {
+  --bg: 242 243 247;
+  --surface: 255 255 255;
+  --surface-2: 245 246 249;
+  --line: 227 229 234;
+  --ink: 21 22 26;
+  --muted: 107 110 120;
+  --accent: 16 169 87;
+  --accent-ink: 255 255 255;
+  --kcal: 217 119 6;
+  color-scheme: light;
+}
+
+@layer base {
+  h1, h2, h3, .font-display { letter-spacing: 0.01em; }
+  ::selection { background: rgb(var(--accent) / 0.35); }
+}
+
+@layer components {
+  .card { @apply rounded-2xl border border-line bg-surface; }
+  .label { @apply font-mono text-[11px] uppercase tracking-[0.18em] text-muted; }
+  .title { @apply font-display text-3xl font-extrabold uppercase md:text-4xl; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 font-display text-sm font-bold uppercase tracking-wide transition active:scale-[.98] disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-accent { @apply btn bg-accent text-accent-ink shadow-[0_0_24px_-6px_rgb(var(--accent)/0.6)] hover:brightness-110; }
+  .btn-ghost { @apply btn border border-line bg-transparent text-ink hover:bg-surface2; }
+  .input { @apply w-full rounded-xl border border-line bg-surface2 px-4 py-2.5 text-sm text-ink placeholder:text-muted/70 outline-none focus:border-accent/70 focus:ring-2 focus:ring-accent/20; }
+  .chip { @apply inline-flex items-center gap-1 rounded-full border px-2.5 py-0.5 text-[11px] font-semibold; }
+  .option { @apply relative flex min-h-[96px] flex-col items-center justify-center gap-2 rounded-xl border border-line bg-surface p-4 text-center transition hover:border-muted/60; }
+  .option-on { @apply border-accent bg-accent/10 shadow-[0_0_0_1px_rgb(var(--accent)/0.6)]; }
+}
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { scrollbar-width: none; }
